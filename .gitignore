@@ -1,0 +1,17 @@
+AGENTS.md
+dist
+.DS_Store
+node_modules
+__pycache__
+.pytest_cache
+*.log
+build
+venv
+.coverage
+*.pyc
+env
+.env.local
+coverage.xml
+tmp
+*.egg-info
+cache

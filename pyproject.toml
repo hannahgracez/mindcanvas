@@ -1,0 +1,12 @@
+[project]
+name = "mindcanvas"
+version = "0.0.1"
+description = "Local-first notes scratchpad with a tiny CLI"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name="Hannah", email="tzycvxtk2933@outlook.com"}]
+dependencies = []
+
+[project.scripts]
+mindcanvas = "mindcanvas.cli:main"
+
