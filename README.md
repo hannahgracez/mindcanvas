@@ -12,3 +12,5 @@ This repo tracks the project from the first sketch to a minimal usable CLI. Comm
 
 Status: pre-alpha. APIs may change.
 
+\nA tiny CLI helps capture notes quickly.
+\nA tiny CLI helps capture notes quickly.
