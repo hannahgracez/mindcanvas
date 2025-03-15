@@ -14,3 +14,4 @@ Status: pre-alpha. APIs may change.
 
 \nA tiny CLI helps capture notes quickly.
 \nA tiny CLI helps capture notes quickly.
+\nUsage:\n- mindcanvas init --path notespace\n- mindcanvas add 'Idea' 'Text' --tags idea scratch\n- mindcanvas list\n- mindcanvas export
