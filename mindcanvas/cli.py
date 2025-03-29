@@ -37,7 +37,7 @@ def cmd_export(args: argparse.Namespace) -> None:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser(prog="mindcanvas", description="Local-first notes scratchpad")
+    p = argparse.ArgumentParser(prog="mindcanvas", description="Local-first notes scratchpad (no sync, just files)")
     p.add_argument("--path", default=".", help="workspace directory (default: .)")
     sub = p.add_subparsers(dest="cmd", required=True)
 
@@ -67,4 +67,3 @@ def main(argv: List[str] | None = None) -> int:
 
 if __name__ == "__main__":  # pragma: no cover
     raise SystemExit(main())
-
