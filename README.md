@@ -18,3 +18,4 @@ Status: pre-alpha. APIs may change.
 \nContributing: open an issue first; tiny PRs welcome.
 \nExport: writes export/notes.jsonl with one note per line.
 \nRequires Python 3.10+.
+\nQuickstart:\npython -m mindcanvas.cli init --path ./mc
